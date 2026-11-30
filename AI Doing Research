@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence: Own a Piece of the Future | Brandon's Blog</title>
+    <style>
+        :root {
+            --primary: #0f2b46;
+            --secondary: #1d4ed8;
+            --text-dark: #1f2937;
+            --text-light: #f9fafb;
+            --bg-light: #f3f4f6;
+            --accent: #059669;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--primary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #93c5fd;
+        }
+
+        /* Article Structure */
+        .article-container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+            color: var(--primary);
+        }
+
+        .article-header {
+            margin-bottom: 2.5rem;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 1.5rem;
+        }
+
+        .article-header h1 {
+            color: var(--primary);
+            font-size: 2.75rem;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+
+        .article-meta {
+            color: #6b7280;
+            font-size: 0.95rem;
+        }
+
+        /* Body Copy */
+        .article-content p {
+            font-size: 1.1rem;
+            color: #374151;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .article-content h2 {
+            color: var(--primary);
+            font-size: 1.75rem;
+            margin: 2.5rem 0 1rem 0;
+        }
+
+        .article-content a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        .article-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b1f33;
+            color: #9ca3af;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            margin-top: 8rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; }
+            nav ul { margin-top: 1rem; }
+            nav ul li { margin-left: 1rem; }
+            .article-header h1 { font-size: 2.25rem; }
+            .article-container { margin: 2rem auto; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Navigation Header -->
+    <nav>
+        <div class="logo">BRANDON KIRBY, MBA</div>
+        <ul>
+            <li><a href="blog.html">Brandon's Blog</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="article-container">
+
+        <a href="blog.html" class="back-link">← Back to Blog</a>
+
+        <header class="article-header">
+            <h1>Artificial Intelligence: Don't Just Watch the Future. Own a Piece of It.</h1>
+            <div class="article-meta">
+                Published: November 2026 | Category: Artificial Intelligence &amp; Investing
+            </div>
+        </header>
+
+        <div class="article-content">
+
+            <p>Every generation experiences technological advancements that fundamentally change the world. Electricity, automobiles, computers and the internet transformed how we live, work and conduct business.</p>
+
+            <p>Artificial intelligence may be the next great transformation. And this time, the implications could be even greater.</p>
+
+            <p>AI isn't simply creating another technology industry. It's potentially changing how every industry operates.</p>
+
+            <h2>Consider the Possibilities</h2>
+
+            <p><strong>Science and Medicine:</strong> AI could accelerate drug discovery, help researchers understand complex diseases and dramatically shorten the time required to develop new treatments.</p>
+
+            <p><strong>Engineering:</strong> Imagine AI systems capable of testing thousands of engineering designs, identifying weaknesses and optimizing everything from aircraft to bridges and advanced manufacturing.</p>
+
+            <p><strong>Cryptography and Cybersecurity:</strong> AI could help develop more sophisticated security systems, identify vulnerabilities and transform how we protect our financial and digital infrastructure.</p>
+
+            <p><strong>Economic Modelling:</strong> The ability to analyze enormous quantities of information and identify previously hidden relationships could fundamentally change economic forecasting, financial research and business decision-making.</p>
+
+            <p>We're already seeing glimpses of what's possible. In November 2026, Levent Alpöge, a mathematician working at Anthropic, announced that he had developed a proposed proof of the famous Riemann Hypothesis in collaboration with Claude AI. The problem has challenged mathematicians since 1859. The proof was formalized using Lean, a system that allows mathematical arguments to be checked by computers, and subsequently passed independent machine verification. Broader mathematical scrutiny is still ongoing. The announcement illustrates just how far AI-assisted mathematical research may be able to take us.</p>
+
+            <p>And we're only beginning to understand its potential.</p>
+
+            <h2>Own a Piece of the Future</h2>
+
+            <p>The companies driving this transformation aren't limited to those developing AI software. They include semiconductor manufacturers, data-centre operators, cloud computing providers, technology infrastructure companies and businesses integrating AI into their operations.</p>
+
+            <p>These companies are helping build the foundations of tomorrow's economy.</p>
+
+            <p>As investors, we have an opportunity to participate in that growth.</p>
+
+            <p>Nobody knows exactly which companies will emerge as the biggest winners. Some will fail, valuations will fluctuate, and technological leaders will change. That's why diversification and thoughtful investment selection remain important.</p>
+
+            <p>But one thing deserves serious consideration: <strong>Do you want to watch this transformation happen, or do you want to own a piece of the companies making it happen?</strong></p>
+
+            <p>You don't need to understand how artificial intelligence works to participate in its economic potential. You need to recognize the direction the world is moving and consider whether your investment portfolio reflects it.</p>
+
+            <p>The next decade could bring advancements that we can barely imagine today.</p>
+
+            <p><strong>Don't get left watching from the sidelines.</strong></p>
+
+            <p><strong>Make sure our advancements become your advancements.</strong></p>
+
+            <p><em>Investing involves risk, and returns are not guaranteed. Investment decisions should reflect your individual financial circumstances, objectives and risk tolerance.</em></p>
+
+        </div>
+
+    </main>
+
+    <!-- Universal Footer -->
+    <footer>
+        <p>&copy; 2026 Brandon Kirby. All Rights Reserved.</p>
+        <p style="font-size: 0.75rem; margin-top: 0.5rem; color: #6b7280;">
+            Disclaimer: Licensing credentials via IFIC and LLQP framework.
+            Specific financial strategies and product availabilities are subject
+            to provincial regulatory guidelines.
+        </p>
+    </footer>
+
+</body>
+</html>
