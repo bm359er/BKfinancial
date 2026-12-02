@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Great Warren Buffet</title>
+
+    <meta name="description" content="Discover Warren Buffett's investment philosophy, long-term value investing strategy, remarkable philanthropy and belief that business ethics begins with integrity.">
+
+    <meta name="keywords" content="Warren Buffett, Warren Buffett investing strategy, Warren Buffett investment philosophy, value investing, long-term investing, Berkshire Hathaway, business ethics, investment strategy">
+
+    <meta name="author" content="Brandon Kirby">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #172b4d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        nav {
+            background-color: #243b60;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 35px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #172b4d;
+            margin-top: 30px;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        .article-highlight {
+            font-size: 19px;
+            font-weight: bold;
+            color: #243b60;
+            border-left: 4px solid #d6a83e;
+            padding-left: 18px;
+            margin: 30px 0;
+        }
+
+        footer {
+            background-color: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 15px;
+                padding: 22px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Brandon Kirby Financial</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+    <article>
+
+        <h1>Warren Buffett: The Investment Strategy That Changed How the World Builds Wealth</h1>
+
+        <div class="article-meta">
+            Published: December 2026 | Category: Investing
+        </div>
+
+        <p><strong>Warren Buffett's death marks the end of an era, but his investment philosophy may be more valuable today than ever.</strong></p>
+
+        <p>Warren Buffett revolutionized investing by making a deceptively simple observation: buying a stock means buying a piece of a business.</p>
+
+        <p>While Wall Street became increasingly obsessed with algorithms, market timing, technical indicators and predicting the next market movement, Buffett focused on something much simpler. He wanted to own outstanding companies that made money, had strong competitive advantages and were managed by people he trusted.</p>
+
+        <p>His philosophy was straightforward: buy great businesses at reasonable prices, then hold them for the long term.</p>
+
+        <p>In his 1988 shareholder letter, Buffett wrote that when he owned portions of outstanding businesses with outstanding management, his favourite holding period was <strong>forever</strong>.</p>
+
+        <p>It was a rejection of the idea that successful investing required constantly knowing when to get in and when to get out. Rather than trying to predict tomorrow's market, Buffett wanted to participate in the long-term growth of businesses. The ideal time to sell a truly exceptional company? Perhaps never.</p>
+
+        <p>His approach helped transform Berkshire Hathaway from a struggling textile manufacturer into one of the world's most valuable companies, creating extraordinary wealth for generations of shareholders.</p>
+
+        <h2>Warren Buffett's Philanthropy: Wealth With a Purpose</h2>
+
+        <p>And Buffett understood that wealth came with responsibility. He pledged to donate more than 99% of his fortune to philanthropic causes and contributed tens of billions of dollars to organizations including the Gates Foundation. He also helped establish the Giving Pledge, encouraging other wealthy individuals to dedicate much of their fortunes to helping others.</p>
+
+        <h2>Business Ethics: Why Character Matters More Than Intelligence</h2>
+
+        <p>But perhaps his most important lesson wasn't about money. It was about character.</p>
+
+        <p>Buffett famously emphasized three qualities when evaluating people: integrity, intelligence and energy. He explained that without integrity, intelligence and ambition could actually become dangerous. As he put it, if someone lacks integrity, you would rather they be dumb and lazy than smart and energetic.</p>
+
+        <p>That is a lesson every business should take seriously. Intelligence can create opportunities. Hard work can produce results. But without honesty, neither can be trusted.</p>
+
+        <h2>The Enduring Lesson of Warren Buffett's Investment Philosophy</h2>
+
+        <p>Warren Buffett spent a lifetime demonstrating that successful investing doesn't have to be complicated. Find good businesses. Understand what you own. Pay a sensible price. Be patient. And never underestimate the importance of the people running the company.</p>
+
+        <p class="article-highlight">The greatest investors don't just trade stocks. They become owners of businesses.</p>
+
+        <p>That may be Warren Buffett's most enduring legacy.</p>
+
+    </article>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Brandon Kirby Financial. All rights reserved.</p>
+    <p><a href="blog.html">Return to Brandon's Blog</a></p>
+</footer>
+
+</body>
+</html>
