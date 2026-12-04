@@ -1,0 +1,465 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Who Gets to Decide? | Brandon Kirby Financial</title>
+
+    <meta name="description" content="Bill C-39 raises an important question about Canada's future: who should decide how major development projects affect local communities, Indigenous peoples and the environment?">
+
+    <meta name="keywords" content="Bill C-39, Canada, local self-determination, Indigenous partnerships, sustainable investment, environmental responsibility, green technology">
+
+    <meta property="og:title" content="Who Gets to Decide?">
+    <meta property="og:description" content="Bill C-39, local self-determination and the future of sustainable investment.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://brandonkirbyfinancial.com/who-gets-to-decide.html">
+    <meta property="og:image" content="https://brandonkirbyfinancial.com/Rockymountainnps_(1).jpg">
+    <meta property="og:image:alt" content="A wilderness landscape in the Canadian Rocky Mountains">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Who Gets to Decide?">
+    <meta name="twitter:description" content="Bill C-39, local self-determination and the future of sustainable investment.">
+    <meta name="twitter:image" content="https://brandonkirbyfinancial.com/Rockymountainnps_(1).jpg">
+
+    <link rel="canonical" href="https://brandonkirbyfinancial.com/who-gets-to-decide.html">
+
+    <style>
+        :root {
+            --primary: #0f2b46;
+            --secondary: #1d4ed8;
+            --text-dark: #1f2937;
+            --text-light: #f9fafb;
+            --bg-light: #f3f4f6;
+            --accent: #059669;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: #ffffff;
+        }
+
+        header {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 20px 5%;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand {
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .brand a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .article-container {
+            max-width: 800px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #4b5563;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .article-meta {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-bottom: 25px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 5px;
+            margin: 25px 0 30px;
+        }
+
+        .image-caption {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin-top: -22px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.55rem;
+            margin-top: 35px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        a {
+            color: var(--secondary);
+        }
+
+        .article-link {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            margin: 8px 0;
+        }
+
+        footer a {
+            color: #ffffff;
+        }
+
+        .disclaimer {
+            max-width: 800px;
+            margin: 15px auto 0;
+            font-size: 0.8rem;
+            color: #d1d5db;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .nav-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="brand">
+            <a href="index.html">BRANDON KIRBY, MBA</a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="article-container">
+
+    <h1>Who Gets to Decide?</h1>
+
+    <div class="subtitle">
+        Bill C-39, Local Self-Determination and the Future of Sustainable Investment
+    </div>
+
+    <div class="article-meta">
+        Published: December 2026 | Category: Economics &amp; Sustainable Investing
+    </div>
+
+    <img
+        class="hero-image"
+        src="Rockymountainnps_(1).jpg"
+        alt="A wilderness landscape in the Canadian Rocky Mountains"
+        loading="eager"
+    >
+
+    <p>
+        Canada needs investment. We need infrastructure, new technologies,
+        responsible resource development and businesses capable of competing
+        in an increasingly demanding global economy. But as we consider how
+        to encourage that investment, there is a more fundamental question
+        worth asking: <strong>who gets to decide what happens to the communities
+        and environments affected by development?</strong>
+    </p>
+
+    <p>
+        Bill C-39 raises important questions about how Canada makes decisions
+        about major projects. Its approach to streamlining federal reviews
+        may appeal to those frustrated by regulatory delays. But efficiency
+        should not be the only measure by which we judge a development process.
+        We should also consider whether the people who will live with the
+        consequences have a meaningful voice in the decisions being made.
+    </p>
+
+    <h2>Those Closest to the Consequences</h2>
+
+    <p>
+        People who live near a proposed development often understand things
+        that decision-makers hundreds or thousands of kilometres away cannot
+        easily appreciate. They know the local waterways, wildlife, land,
+        infrastructure and the practical realities of their communities.
+        They are also the people most likely to experience the project's
+        environmental and social consequences.
+    </p>
+
+    <p>
+        There is a reasonable democratic principle here: those who bear the
+        greatest consequences of a decision should have meaningful influence
+        over it. That means more than simply providing an opportunity to
+        submit comments after the broad direction has already been established.
+        Consultation and decision-making are not the same thing.
+    </p>
+
+    <p>
+        This is not an argument against development. Communities may welcome
+        a project because it creates employment, generates revenue, improves
+        infrastructure or brings new economic opportunities. The point is
+        that their support should matter just as much as their opposition.
+        Development is more legitimate when the people closest to it have
+        a genuine role in determining its future.
+    </p>
+
+    <h2>Indigenous Partnerships Are an Economic Opportunity</h2>
+
+    <p>
+        Indigenous participation should be understood as more than a
+        regulatory obligation. It can be an opportunity to build stronger
+        projects and more durable economic relationships.
+    </p>
+
+    <p>
+        Across Canada, Indigenous communities are increasingly participating
+        in economic development through impact-benefit agreements, ownership
+        arrangements and other forms of partnership. The Williams Lake First
+        Nation, for example, has negotiated agreements with mining companies
+        that connect resource development with employment and economic
+        benefits for its community.
+    </p>
+
+    <p>
+        The Squamish Nation's Sen̓áḵw development in Vancouver offers another
+        example of Indigenous-led development and the exercise of jurisdiction
+        over Indigenous land. These examples demonstrate that Indigenous
+        participation and substantial economic development are not mutually
+        exclusive.
+    </p>
+
+    <p>
+        It would be too simplistic to claim that partnerships always make
+        projects faster. They require negotiation, planning and meaningful
+        commitments. But it is equally simplistic to assume that giving
+        Indigenous communities a meaningful stake necessarily creates delay.
+        Trust, shared economic interests and clear agreements can help
+        reduce conflict and make projects more predictable over the long term.
+    </p>
+
+    <h2>Faster Approvals Are Not the Same as Faster Development</h2>
+
+    <p>
+        One of the central arguments for streamlining project reviews is that
+        Canada needs to move faster. That is a legitimate concern. However,
+        we should distinguish between the time required for a federal
+        decision and the time required to deliver a functioning project.
+    </p>
+
+    <p>
+        Bill C-39 proposes a one-year federal decision timeline in certain
+        circumstances, beginning after a proponent has submitted a
+        comprehensive application and the required studies and information.
+        That is not a promise that a project will move from conception to
+        commercial operation in one year.
+    </p>
+
+    <p>
+        A major project still requires financing, engineering, environmental
+        studies, provincial and other applicable approvals, negotiations
+        with affected communities, construction and, in some cases, resolution
+        of legal disputes. Federal review is only one part of that process.
+    </p>
+
+    <p>
+        Streamlining federal approvals may reduce some administrative delays.
+        But it does not, by itself, establish that reducing local influence
+        will make the entire development process faster. A project that
+        advances quickly on paper but faces sustained opposition, litigation
+        or a loss of public trust may not be an efficient project at all.
+    </p>
+
+    <h2>Environmental Responsibility and Investment</h2>
+
+    <p>
+        Environmental responsibility should not be treated as the opposite
+        of economic growth. It can create opportunities for businesses that
+        develop practical solutions to real problems.
+    </p>
+
+    <p>
+        Water treatment, emissions reduction, energy storage, recycling,
+        renewable energy infrastructure and more efficient industrial
+        processes are all areas where innovation can create commercial value
+        while addressing environmental challenges.
+    </p>
+
+    <p>
+        Strong environmental safeguards can also protect the long-term
+        economics of a project. Poor planning can create remediation costs,
+        legal disputes, operational interruptions and liabilities that
+        ultimately fall on businesses, investors and communities.
+        Responsible development means considering those costs before
+        they become someone else's problem.
+    </p>
+
+    <p>
+        For investors, the opportunity is to identify commercially viable
+        companies that are solving genuine environmental problems.
+        I explore that subject further in
+        <a class="article-link" href="How-To-Invest-In-The-Environment.html">
+            How to Invest in the Environment
+        </a>.
+    </p>
+
+    <h2>The Difficult Question of Local Authority</h2>
+
+    <p>
+        Giving affected communities greater authority is not without
+        complications. What constitutes an affected community? Should a
+        municipality have the same influence as a region whose waterways
+        or infrastructure may be affected? How should decisions account
+        for impacts that extend beyond local boundaries? What happens when
+        local preferences conflict with broader regional or national needs?
+    </p>
+
+    <p>
+        Indigenous rights and treaty obligations must also be respected.
+        Canada's existing legal framework recognizes constitutional
+        obligations to consult and, where appropriate, accommodate
+        Indigenous peoples. Those obligations are not interchangeable
+        with ordinary public consultation, and they should not be treated
+        as an administrative inconvenience.
+    </p>
+
+    <p>
+        These are difficult questions, and there is no simple formula that
+        resolves every conflict. But difficulty is not a reason to avoid
+        asking them. The principle of subsidiarity offers a useful starting
+        point: decisions should generally be made at the lowest level of
+        government or community capable of making them effectively.
+    </p>
+
+    <p>
+        National interests matter. So do regional interests, Indigenous
+        rights and the interests of people who will live beside a project.
+        A sound development framework should take all of these seriously
+        rather than assuming that a decision made farther from the affected
+        community is automatically better.
+    </p>
+
+    <h2>Development Should Work for the People Who Live With It</h2>
+
+    <p>
+        Canada does not have to choose between economic growth and
+        environmental responsibility. Nor should we assume that meaningful
+        local participation and investment are incompatible.
+    </p>
+
+    <p>
+        The better question is whether we can build a system in which
+        responsible projects move forward with the genuine support and
+        participation of the people most affected by them.
+    </p>
+
+    <p>
+        Faster decisions have value. Investment has value. Jobs and
+        infrastructure have value. But so do local knowledge, environmental
+        protection, Indigenous partnerships and the right of communities
+        to have a meaningful say in their own future.
+    </p>
+
+    <p>
+        Ultimately, the question raised by Bill C-39 is bigger than one
+        piece of legislation. It is about the kind of country Canada wants
+        to be, and whether the people who bear the consequences of
+        development will have a meaningful role in deciding what that
+        development looks like.
+    </p>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Brandon Kirby Financial. All rights reserved.</p>
+
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="blog.html">Blog</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <div class="disclaimer">
+        This article is for informational and educational purposes only
+        and should not be considered investment, legal or political advice.
+        Views expressed are the author's own.
+    </div>
+</footer>
+
+</body>
+</html>
+```
+```
